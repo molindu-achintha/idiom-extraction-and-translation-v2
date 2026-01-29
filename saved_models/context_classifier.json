@@ -1,0 +1,43 @@
+{
+  "context_types": [
+    "figurative",
+    "literal",
+    "sarcastic",
+    "formal",
+    "informal",
+    "humorous"
+  ],
+  "training_examples": [
+    {
+      "text": "It's raining cats and dogs outside.",
+      "idiom": "raining cats and dogs",
+      "context": "weather description",
+      "usage": "figurative"
+    },
+    {
+      "text": "The old man kicked the bucket yesterday.",
+      "idiom": "kicked the bucket",
+      "context": "death announcement",
+      "usage": "figurative"
+    },
+    {
+      "text": "She accidentally let the cat out of the bag about the surprise party.",
+      "idiom": "let the cat out of the bag",
+      "context": "revealing secrets",
+      "usage": "figurative"
+    },
+    {
+      "text": "Break a leg at the audition tomorrow!",
+      "idiom": "Break a leg",
+      "context": "wishing luck",
+      "usage": "figurative"
+    },
+    {
+      "text": "The math exam was a piece of cake for the top students.",
+      "idiom": "piece of cake",
+      "context": "describing difficulty",
+      "usage": "figurative"
+    }
+  ],
+  "is_trained": true
+}

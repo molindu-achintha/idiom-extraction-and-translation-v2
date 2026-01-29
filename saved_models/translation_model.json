@@ -1,0 +1,15 @@
+{
+  "source_lang": "en",
+  "target_lang": "si",
+  "idiom_translations": {
+    "raining cats and dogs": "හොඳටම වැස්ස වහිනවා",
+    "kick the bucket": "මිය යනවා",
+    "let the cat out of the bag": "රහස හෙළි කරනවා",
+    "break a leg": "සුබ පැතුම්",
+    "piece of cake": "ඉතා පහසු",
+    "cost an arm and a leg": "ඉතා මිල අධික",
+    "hit the nail on the head": "හරියටම කියනවා",
+    "spill the beans": "රහස් හෙළි කරනවා"
+  },
+  "is_trained": true
+}

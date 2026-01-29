@@ -1,0 +1,44 @@
+{
+  "idiom_types": [
+    "weather",
+    "death",
+    "money",
+    "time",
+    "emotions",
+    "relationships",
+    "success",
+    "failure",
+    "difficulty",
+    "secrets",
+    "wishes",
+    "accuracy",
+    "general"
+  ],
+  "type_examples": {
+    "weather": [
+      "raining cats and dogs"
+    ],
+    "death": [
+      "kick the bucket",
+      "kicked the bucket"
+    ],
+    "secrets": [
+      "let the cat out of the bag",
+      "spill the beans"
+    ],
+    "wishes": [
+      "break a leg",
+      "Break a leg"
+    ],
+    "difficulty": [
+      "piece of cake"
+    ],
+    "money": [
+      "cost an arm and a leg"
+    ],
+    "accuracy": [
+      "hit the nail on the head"
+    ]
+  },
+  "is_trained": true
+}
